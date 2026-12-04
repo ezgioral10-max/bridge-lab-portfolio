@@ -14,3 +14,10 @@ wheels/
 # Secrets and data
 .env
 data/
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.rds
+*.parquet
