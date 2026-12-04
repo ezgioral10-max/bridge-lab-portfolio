@@ -4,3 +4,5 @@ The .py file is more like an R Script. You can run it, or you can write in the t
 Day 4: Practiced with pandas which was not super hard since it had a close translation from R anyway.
 
 Day 5: Connected to Git today and learned to push as well as solve conflicts across branches. 
+
+Day 6: Learned to call and send data through APIs
