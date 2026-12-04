@@ -1,4 +1,4 @@
-# Ezgi's Research Portfolio
+# Portfolio Exercises
 
 I am building this repo to learn Python for research and to build an AI interviewer for surveys, inspired by Chopra & Haaland, "Conducting qualitative interviews with AI". It grows day by day: from simulated study data and its analysis, to LLM pipelines, to a working AI interviewer embedded in a survey experiment.
 
