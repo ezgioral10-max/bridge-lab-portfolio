@@ -15,5 +15,3 @@ def assign_arms(ids, arms, seed):
 def pay(minutes, rate = 9.0):
     "Return payment in GBP for a given number of minutes at a given rate in GBP per hour."
     return round(minutes * rate / 60, 2)    
-
-# oops
