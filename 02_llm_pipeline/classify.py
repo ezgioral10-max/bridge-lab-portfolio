@@ -54,5 +54,5 @@ for a in ANSWERS:
 
 df = pd.DataFrame(rows)
 print(df.to_string())
-print("Mean agreement:", df["agree"],mean())
+print("Mean agreement:", df["agree"].mean())
 print("Fully stable answers:", (df["agree"] ==1).sum(), "of", len(df))    
