@@ -6,3 +6,6 @@ Day 4: Practiced with pandas which was not super hard since it had a close trans
 Day 5: Connected to Git today and learned to push as well as solve conflicts across branches. 
 
 Day 6: Learned to call and send data through APIs
+
+
+Day 7: Run-to-run agreement was 100% on 8 answers across 4 times, so the coding is reproducible, but that says nothing about validity: that needs comparison with human coders.
